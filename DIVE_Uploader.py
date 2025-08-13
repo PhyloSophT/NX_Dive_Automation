@@ -32,7 +32,7 @@ project = Project()
 try:
     project = Project.get(name="NXDIVE")[0]
 except:
-    project.add(name="NXDIVE")
+    project.add(name="NX_Fusion_DIVE")
 
 stl_dateien = [f for f in os.listdir(cad_dir) if f.endswith(".stl")]
 anzahl = len(stl_dateien)
@@ -40,9 +40,9 @@ anzahl = len(stl_dateien)
 # upload
 
 for i in range(anzahl):
-    simulation = project.add_simulation(name=f"FUSIONQuadrat{i+1}")
+    simulation = project.add_simulation(name=f"Quadrat{i+1}")
     Part = simulation.add_wall_boundary(
-    name=f"FUSIONQuadrat{i+1}",
+    name=f"Quadrat{i+1}",
     filepath=f"{cad_dir}/Part_version{i+1}.stl",
 )
 
@@ -59,4 +59,5 @@ simulation.update_settings(settings)
 
 # add automated calculation domain
 settings = Settings(calc_domain_active=True)
+
 simulation.update_settings(settings)
