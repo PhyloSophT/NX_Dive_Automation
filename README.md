@@ -21,7 +21,5 @@ With these programs, we can establish an automated pipeline for optimization pro
 
 Other than numerical results, visual results can be evaluated in Paraview, with DIVE we can export the simulation results to Paraview with Python automatically
 
-https://github.com/user-attachments/assets/7d3b38e1-56a2-4e69-82d3-6b0855bc7721
-
 https://github.com/user-attachments/assets/386ac23a-b485-4256-a039-62b1fea2b7a6
 
