@@ -1,9 +1,24 @@
 # NX_FUSION_DIVE_Automation
-This tool automates model updates, runs batch simulations, and extracts/analyses results, enabling rapid design iteration and data-driven engineering decisions. The applicable softwares are Siemens NX, AutoDesk Fusion and DIVE, but with minor configuration the programs can be rewritten for desired softwares
+NX_FUSION_DIVE_Automation is a Python-based tool for automating CAD model updates, batch simulations, and result extraction. It enables fast design iteration and data-driven decision-making in engineering workflows.
+
+Compatible with:
+
+• [Siemens NX](https://plm.sw.siemens.com/de-DE/nx/)
+• [Autodesk Fusion](https://www.autodesk.com/products/fusion-360/personal)
+• [DIVE (Cloud-Based Simulation)](https://dive-solutions.de)  
+With minor configuration, this tool can be adapted for other CAD or simulation platforms.
+
+# Key Features
+• Automated parameter updates via NX/Open API (Python scripting)  
+• Batch model generation from CSV data  
+• Parallel simulation using DIVE cloud platform  
+• Automatic STL/STEP export for simulation  
+• Result extraction and visualization with Paraview  
+• Fully automatable optimization pipelines  
 
 # Project Showcase with Siemens NX
 
-The NX Open API can only be accessed inside the program itself, the Term for applicable code is scripts and can be run in the Journal-Manager of NX, while C/C++ are compatible, the code has been written in Python as it's lends itself well to automation
+The NX Open API can only be accessed inside the program itself, the Term for applicable code is scripts and can be run in the Journal-Manager of NX, while C/C++ are compatible, the code has been written in Python as it lends itself well to automation
 
 <img width="809" height="556" alt="1" src="https://github.com/user-attachments/assets/fc368a17-f521-4452-974f-acdda133accd" />
 
@@ -11,7 +26,7 @@ The most important class For the parameterization are the Expressions, changes i
 
 <img width="1233" height="546" alt="2" src="https://github.com/user-attachments/assets/0355e533-fdc6-42b2-8305-80d4141887c7" />
 
-We can read a CSV file and apply different parameter groups to our part and save each version seperately as a stl file which later can be uploaded to our cloud-based Simulation software. (STEP files are also compatible)
+We can read a CSV file and apply different parameter groups to our part and save each version separately as a stl file which later can be uploaded to our cloud-based Simulation software. (STEP files are also compatible)
 
 <img width="552" height="207" alt="3" src="https://github.com/user-attachments/assets/5f5aa868-7e4d-43ad-9285-0d7c543b5083" />
 
@@ -37,4 +52,11 @@ https://github.com/user-attachments/assets/386ac23a-b485-4256-a039-62b1fea2b7a6
 An Example of an electric polisher filled with water simulated in DIVE
 
 # Optimizations
-The implementation of a GUI helps make the program easier to use for it's user
+The implementation of a GUI helps make the program easier to use for its user
+
+# Software Stack
+• Python 3.13.5+
+• NXOpen API (Python)
+• Autodesk adsk API (Python)
+• DIVE fisherman API
+• Paraview (for visualization)
