@@ -67,25 +67,26 @@ def main():
     with open(csv_path, mode='r', newline='') as csvfile:
         reader = csv.reader(csvfile, delimiter=';')
         header = next(reader)
-        # Kopfzeile mit neuer Spalte "Fläche"
-        if len(header) < 5:
-            header.append("Fläche")
-        else:
-            header[4] = "Fläche"
-        rows.append(header)
+
+        # ignore, only used for calculation purposes
+        #if len(header) < 5:
+         #   header.append("Fläche")
+        #else:
+         #   header[4] = "Fläche"
+        #rows.append(header)
 
         for row in reader:
-            # Falls weniger als 5 Spalten, erweitern mit leeren Feldern
+            
             while len(row) < 5:
                 row.append("")
             rows.append(row)
 
-    results = [rows[0]]  # Kopfzeile
+    results = [rows[0]]  
     
     for i, row in enumerate(rows[1:], start=2):
         
         try:
-            # Nur die ersten 4 Spalten als float lesen
+            
             breite = float(row[0])
             hoehe = float(row[1])
             laenge = float(row[2])
@@ -101,3 +102,4 @@ def main():
    
 if __name__ == '__main__':
     main()
+
