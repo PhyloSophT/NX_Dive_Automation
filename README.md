@@ -3,9 +3,9 @@ NX_FUSION_DIVE_Automation is a Python-based tool for automating CAD model update
 
 Compatible with:
 
-• [Siemens NX](https://plm.sw.siemens.com/de-DE/nx/)
-• [Autodesk Fusion](https://www.autodesk.com/products/fusion-360/personal)
-• [DIVE (Cloud-Based Simulation)](https://dive-solutions.de)  
+• [Siemens NX](https://plm.sw.siemens.com/de-DE/nx/)  
+• [Autodesk Fusion](https://www.autodesk.com/products/fusion-360/personal)  
+• [DIVE (Cloud-Based Simulation)](https://dive-solutions.de)    
 With minor configuration, this tool can be adapted for other CAD or simulation platforms.
 
 # Key Features
