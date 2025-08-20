@@ -22,7 +22,7 @@ def saveFilestl(index):
     root = design.rootComponent
 
     exportMgr = design.exportManager
-    body = root.bRepBodies.item(0)  # Nimm den ersten Körper
+    body = root.bRepBodies.item(0)  # takes first body
 
     stlOptions = exportMgr.createSTLExportOptions(body, os.path.join(output_dir, f"Body_{index}.stl"))
     stlOptions.meshRefinement = adsk.fusion.MeshRefinementSettings.MeshRefinementMedium
@@ -40,8 +40,7 @@ def set_parameters(Breite, Höhe, Länge, BDM):
     def set_model_param(name, value):
         param = params.itemByName(name)
         if param:
-            param.expression = str(value)  # Einheit nicht vergessen falls nötig, z.B. "50 mm"
-
+            param.expression = str(value)  
     set_model_param("breite", Breite)
     set_model_param("hoehe", Höhe)
     set_model_param("laenge", Länge)
@@ -91,3 +90,4 @@ def run(context):
 
 
     
+
