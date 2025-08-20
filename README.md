@@ -1,12 +1,17 @@
-The NX Open API can only be accessed inside the program itself, the Term for applicable code is scripts and can be run in the Journal-Manager of NX,
+# NX_FUSION_DIVE_Automation
+This tool automates model updates, runs batch simulations, and extracts/analyses results, enabling rapid design iteration and data-driven engineering decisions. The applicable softwares are Siemens NX, AutoDesk Fusion and DIVE, but with minor configuration the programs can be rewritten for desired softwares
+
+# Project Showcase with Siemens NX
+
+The NX Open API can only be accessed inside the program itself, the Term for applicable code is scripts and can be run in the Journal-Manager of NX, while C/C++ are compatible, the code has been written in Python as it's lends itself well to automation
 
 <img width="809" height="556" alt="1" src="https://github.com/user-attachments/assets/fc368a17-f521-4452-974f-acdda133accd" />
 
-The most important class For the parameterization are the Expressions, changes in their values are reflected in realtime
+The most important class For the parameterization are the Expressions, changes in their values are reflected in realtime. In this example the values for the cubes width, length and height has been changed. The Expression window can be opened with STRG + E
 
 <img width="1233" height="546" alt="2" src="https://github.com/user-attachments/assets/0355e533-fdc6-42b2-8305-80d4141887c7" />
 
-We can read a CSV file and apply different parameter groups to our part and save each version seperately as a stl file
+We can read a CSV file and apply different parameter groups to our part and save each version seperately as a stl file which later can be uploaded to our cloud-based Simulation software. (STEP files are also compatible)
 
 <img width="552" height="207" alt="3" src="https://github.com/user-attachments/assets/5f5aa868-7e4d-43ad-9285-0d7c543b5083" />
 
@@ -25,7 +30,11 @@ With these programs, we can establish an automated pipeline for optimization pro
 
 <img width="1207" height="383" alt="4" src="https://github.com/user-attachments/assets/619f3fa7-4f8c-4506-80a7-b36a53808b00" />
 
-Other than numerical results, visual results can be evaluated in Paraview, with DIVE we can export the simulation results to Paraview with Python automatically
+Other than numerical results, visual results can be evaluated in Paraview, with DIVE we can export the simulation results to Paraview with Python automatically. Note that the timesteps are downloaded in zip batches of 1GB to make unzipping and sorting easier, the DIVE_file_extractor.py has been created
 
 https://github.com/user-attachments/assets/386ac23a-b485-4256-a039-62b1fea2b7a6
 
+An Example of an electric polisher filled with water simulated in DIVE
+
+# Optimizations
+The implementation of a GUI helps make the program easier to use for it's user
