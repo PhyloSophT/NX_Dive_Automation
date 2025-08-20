@@ -52,11 +52,12 @@ https://github.com/user-attachments/assets/386ac23a-b485-4256-a039-62b1fea2b7a6
 An Example of an electric polisher filled with water simulated in DIVE
 
 # Optimizations
-The implementation of a GUI helps make the program easier to use for its user
+The implementation of a GUI helps make the program easier to use for its user  
+The Project could be expanded with Machine learning or LLM API to reduce computational time done by its user
 
 # Software Stack
-• Python 3.13.5+
-• NXOpen API (Python)
-• Autodesk adsk API (Python)
-• DIVE fisherman API
+• Python 3.13.5+  
+• NXOpen API (Python)  
+• Autodesk adsk API (Python)  
+• DIVE fisherman API  
 • Paraview (for visualization)
